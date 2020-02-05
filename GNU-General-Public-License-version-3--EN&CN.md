@@ -1,5 +1,5 @@
 
-* -- 20200206 UPDATED --
+-- 20200206 UPDATED --
 
 # GNU General Public License version 3
 ## GUN通用公共许可协议 v3 （GPL v3）
