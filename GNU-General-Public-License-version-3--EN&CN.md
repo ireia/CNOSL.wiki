@@ -1,8 +1,8 @@
 
-------------------20200206 UPDATED------------------------
+* -- 20200206 UPDATED --
 
-GNU General Public License version 3
-GUN通用公共许可协议 v3 （GPL v3）
+# GNU General Public License version 3
+## GUN通用公共许可协议 v3 （GPL v3）
 ________________________________________
 GNU GENERAL PUBLIC LICENSE
 Version 3, 29 June 2007
@@ -15,8 +15,8 @@ This Chinese translation applies CC BY-NC-SA 4.0 (Attribution-Non Commercial-Sha
 Author: Qin Pengfei | qinpengfei@debund.com
 
 
-Preamble
-引言
+### Preamble
+### 引言
 
 The GNU General Public License is a free, copyleft license for software and other kinds of works.
 GUN通用公共许可协议（为方便阅读，以下简称“GPL协议”）是一种适用于软件和其他各类作品的自由、不可加以限制的 （copyleft）版权许可协议。
@@ -48,11 +48,12 @@ Finally, every program is threatened constantly by software patents. States shou
 The precise terms and conditions for copying, distribution and modification follow.
 以下是关于复制、分发以及修改的详细条款和条件。
 
-TERMS AND CONDITIONS
-条款和条件
+### TERMS AND CONDITIONS
+### 条款和条件
 
-0. Definitions.
-0. 定义
+### 0. Definitions.
+### 0. 定义
+
 “This License” refers to version 3 of the GNU General Public License.
 “本协议”是指GUN通用公共许可协议第3版。
 
@@ -76,8 +77,10 @@ To “convey” a work means any kind of propagation that enables other parties 
 
 An interactive user interface displays “Appropriate Legal Notices” to the extent that it includes a convenient and prominently visible feature that (1) displays an appropriate copyright notice, and (2) tells the user that there is no warranty for the work (except to the extent that warranties are provided), that licensees may convey the work under this License, and how to view a copy of this License. If the interface presents a list of user commands or options, such as a menu, a prominent item in the list meets this criterion.
 一个显示“适当的法律声明”的用户交互界面应具有下列方便且醒目的可见特征：（1）显示适当的版权声明，以及（2）告知用户该作品不存在任何保证（提供保证的除外）、被许可人可以根据本协议转发作品以及查阅本协议的途径。如果界面展示的是一系列命令或选项，例如菜单，在列表提供醒目的选项方能满足上述要求。
-1. Source Code.
-1. 源代码
+
+### 1. Source Code.
+### 1. 源代码
+
 The “source code” for a work means the preferred form of the work for making modifications to it. “Object code” means any non-source form of a work.
 作品的“源代码”是指对作品进行修改所首选的作品形式。“目标代码”是指作品的任何非源代码形式。
 
@@ -96,8 +99,9 @@ The Corresponding Source need not include anything that users can regenerate aut
 The Corresponding Source for a work in source code form is that same work.
 作品相应的源代码如是源代码形式，其即等同于作品本身。
 
-2. Basic Permissions.
-2. 基本许可
+### 2. Basic Permissions.
+### 2. 基本许可
+
 All rights granted under this License are granted for the term of copyright on the Program, and are irrevocable provided the stated conditions are met. This License explicitly affirms your unlimited permission to run the unmodified Program. The output from running a covered work is covered by this License only if the output, given its content, constitutes a covered work. This License acknowledges your rights of fair use or other equivalent, as provided by copyright law.
 根据本协议授予的所有权利的期限为程序的版权期限，此等授权在满足条件的情况下是不可撤销的。本协议明确确认你不受限制地运行未修改的程序的权利。仅在输出内容构成受保护的作品时，运行受保护的作品所产生的输出受本协议的约束。本协议承认你根据版权法律所享有的合理使用的权利以及其他等同的权利。
 
