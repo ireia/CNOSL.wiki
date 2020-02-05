@@ -5,13 +5,20 @@
 ## GUN通用公共许可协议 v3 （GPL v3）
 ________________________________________
 GNU GENERAL PUBLIC LICENSE
+
 Version 3, 29 June 2007
+
 Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>
+
 Everyone is permitted to copy and distribute verbatim copies of this license document (English version only), but changing it is not allowed.
 
+
 GUN GENERAL PUBLIC LICENSE - CHINESE VERSION
+
 This Chinese translation applies CC BY-NC-SA 4.0 (Attribution-Non Commercial-Share Alike 4.0 International).
+
 本中文翻译文本适用CC BY-NC-SA 4.0协议。
+
 Author: Qin Pengfei | qinpengfei@debund.com
 
 
@@ -22,27 +29,35 @@ The GNU General Public License is a free, copyleft license for software and othe
 GUN通用公共许可协议（为方便阅读，以下简称“GPL协议”）是一种适用于软件和其他各类作品的自由、不可加以限制的 （copyleft）版权许可协议。
 
 The licenses for most software and other practical works are designed to take away your freedom to share and change the works. By contrast, the GNU General Public License is intended to guarantee your freedom to share and change all versions of a program--to make sure it remains free software for all its users. We, the Free Software Foundation, use the GNU General Public License for most of our software; it applies also to any other work released this way by its authors. You can apply it to your programs, too.
+
 大多数软件和其他作品的许可协议是以排除你分享和修改作品的权利为出发点进行设计的。与之相反，GPL协议意在保证你分享、修改一项程序的各个版本的自由——以保证这项程序对所有用户都是自由软件。我们自由软件基金会在自己的大部分软件中使用了GPL协议，GPL协议同样也适用于任何其他由作者以相同方式发布的作品。你也可以将GPL协议适用于你的程序。
 
 When we speak of free software, we are referring to freedom, not price. Our General Public Licenses are designed to make sure that you have the freedom to distribute copies of free software (and charge for them if you wish), that you receive source code or can get it if you want it, that you can change the software or use pieces of it in new free programs, and that you know you can do these things.
+
 当我们在说free software（自由软件）的时候，这里的free的意思是自由，而不是免费。我们设计GPL协议即是为了确保你能够自由分发自由软件的副本（你可以为此收取费用），确保你能够收到源代码或者在需要的时候取得源代码，确保你能够修改软件或者在新的自由程序中使用其中的片段，并确保你能够确信自己有权做上述的事情。
 
 To protect your rights, we need to prevent others from denying you these rights or asking you to surrender the rights. Therefore, you have certain responsibilities if you distribute copies of the software, or if you modify it: responsibilities to respect the freedom of others.
+
 为了保护你的权利，我们需要防止他人对这些权利进行否认，或者防止他人要求你放弃你的权利。因此，你在分发软件副本或者修改软件的时候，也应当负起尊重他人自由的责任。
 
 For example, if you distribute copies of such a program, whether gratis or for a fee, you must pass on to the recipients the same freedoms that you received. You must make sure that they, too, receive or can get the source code. And you must show them these terms so they know their rights.
+
 例如，如果你分发此类程序的副本，无论是否收费，你必须将你获得的自由同样地给予收到副本的人。你必须确保他人获得或者可以获得程序的源代码。同时你也必须向他们提供本协议的条款，使他们知晓自己的权利。
 
 Developers that use the GNU GPL protect your rights with two steps: (1) assert copyright on the software, and (2) offer you this License giving you legal permission to copy, distribute and/or modify it.
+
 使用GPL协议的开发者通过两步来保障你的权利：（1）申明软件版权（著作权 ）；以及（2）向你提供本许可协议以授予你复制、分发和/或修改该软件的合法许可。
 
 For the developers' and authors' protection, the GPL clearly explains that there is no warranty for this free software. For both users' and authors' sake, the GPL requires that modified versions be marked as changed, so that their problems will not be attributed erroneously to authors of previous versions.
+
 对于开发者和作者的保护，GPL协议明确说明了该自由软件不存在任何保证。同时为了用户和作者，GPL协议要求修改后的版本应对修改进行标注，以免错误地将修改版的问题归咎于先前版本的作者。
 
 Some devices are designed to deny users access to install or run modified versions of the software inside them, although the manufacturer can do so. This is fundamentally incompatible with the aim of protecting users' freedom to change the software. The systematic pattern of such abuse occurs in the area of products for individuals to use, which is precisely where it is most unacceptable. Therefore, we have designed this version of the GPL to prohibit the practice for those products. If such problems arise substantially in other domains, we stand ready to extend this provision to those domains in future versions of the GPL, as needed to protect the freedom of users.
+
 即使生产厂商可以在设备中安装或运行软件的修改版本，但部分设备还是会拒绝用户在其中安装或运行修改版本软件的权限。这与我们保护的用户修改软件的自由这一目标是根本上相违背的。这种不当的系统模式发生在个人产品中的出现恰恰是最不能接受的。因此，我们设计了这一版本的GPL协议来禁止此类产品的做法。如果此类问题还发生在其他领域，我们也为保护用户自由之需，做好了在将来的GPL版本之中的条款扩展至这些领域的准备。
 
 Finally, every program is threatened constantly by software patents. States should not allow patents to restrict development and use of software on general-purpose computers, but in those that do, we wish to avoid the special danger that patents applied to a free program could make it effectively proprietary. To prevent this, the GPL assures that patents cannot be used to render the program non-free.
+
 最后，所有程序都持续面临着软件专利的威胁。国家不应该允许专利限制通用计算机软件的开发和使用，但在存在此类限制的情况下，我们希望避免适用于自由程序的专利可能导致该程序实际上变为专有化的特殊危险。为防止此类情况的发生，GPL协议确保了专利权无法使程序非自由化。
 
 The precise terms and conditions for copying, distribution and modification follow.
@@ -55,54 +70,69 @@ The precise terms and conditions for copying, distribution and modification foll
 ### 0. 定义
 
 “This License” refers to version 3 of the GNU General Public License.
+
 “本协议”是指GUN通用公共许可协议第3版。
 
 “Copyright” also means copyright-like laws that apply to other kinds of works, such as semiconductor masks.
+
 “版权”亦包括适用于其他种类作品的类版权法律，例如半导体光罩。
 
 “The Program” refers to any copyrightable work licensed under this License. Each licensee is addressed as “you”. “Licensees” and “recipients” may be individuals or organizations.
+
 “程序”指根据本协议进行许可的任何受版权保护的作品。每个被许可人称为“你”。“被许可人”和“接收者”可以是个人或组织。
 
 To “modify” a work means to copy from or adapt all or part of the work in a fashion requiring copyright permission, other than the making of an exact copy. The resulting work is called a “modified version” of the earlier work or a work “based on” the earlier work.
+
 “修改（modify）”一个作品是指以需要版权许可的方式对作品的全部或部分进行复制（copy）或者改编（adapt），有别于制作一致的副本。所产生的作品称为前作的“修改版”或“基于”前作的作品。
 
 A “covered work” means either the unmodified Program or a work based on the Program.
+
 “受保护的作品（covered work）”是指未经修改的程序或者基于程序而产生的作品（a work based on the Program）。
 
 To “propagate” a work means to do anything with it that, without permission, would make you directly or secondarily liable for infringement under applicable copyright law, except executing it on a computer or modifying a private copy. Propagation includes copying, distribution (with or without modification), making available to the public, and in some countries other activities as well.
+
 “传播”一个作品是指除在计算机上执行或者修改私有副本以外的，根据所适用的版权法律，只要未经许可实施就会使你承担直接或间接侵权责任的任何行为。传播包括复制、分发（无论修改与否）、向公众提供、以及在一些国家的其他行为。
 
 To “convey” a work means any kind of propagation that enables other parties to make or receive copies. Mere interaction with a user through a computer network, with no transfer of a copy, is not conveying.
+
 “转发”一个作品是指任何一种可以使其他方制作或接收副本的传播行为。仅仅通过计算机网络与用户进行交互，而没有传输任何副本的行为不属于转发。
 
 An interactive user interface displays “Appropriate Legal Notices” to the extent that it includes a convenient and prominently visible feature that (1) displays an appropriate copyright notice, and (2) tells the user that there is no warranty for the work (except to the extent that warranties are provided), that licensees may convey the work under this License, and how to view a copy of this License. If the interface presents a list of user commands or options, such as a menu, a prominent item in the list meets this criterion.
+
 一个显示“适当的法律声明”的用户交互界面应具有下列方便且醒目的可见特征：（1）显示适当的版权声明，以及（2）告知用户该作品不存在任何保证（提供保证的除外）、被许可人可以根据本协议转发作品以及查阅本协议的途径。如果界面展示的是一系列命令或选项，例如菜单，在列表提供醒目的选项方能满足上述要求。
 
 ### 1. Source Code.
 ### 1. 源代码
 
 The “source code” for a work means the preferred form of the work for making modifications to it. “Object code” means any non-source form of a work.
+
 作品的“源代码”是指对作品进行修改所首选的作品形式。“目标代码”是指作品的任何非源代码形式。
 
 A “Standard Interface” means an interface that either is an official standard defined by a recognized standards body, or, in the case of interfaces specified for a particular programming language, one that is widely used among developers working in that language.
+
 “标准接口”是指由受认可的标准组织定义的官方标准，或者在特定编程语言所指定的接口中为该语言的开发者所广泛使用的接口。
 
 The “System Libraries” of an executable work include anything, other than the work as a whole, that (a) is included in the normal form of packaging a Major Component, but which is not part of that Major Component, and (b) serves only to enable use of the work with that Major Component, or to implement a Standard Interface for which an implementation is available to the public in source code form. A “Major Component”, in this context, means a major essential component (kernel, window system, and so on) of the specific operating system (if any) on which the executable work runs, or a compiler used to produce the work, or an object code interpreter used to run it.
+
 可执行作品的“系统库”包括任何（a）不属于主要组件（Major Component）的一部分，但却包含在主要组件封装的一般结构中，并且（b）仅为主要组件的工作提供必要支持或者为使公众获取源代码而实施标准接口提供必要支持的内容，而非该作品的整体。“主要组件”在此背景下是指运行可执行作品所依赖的特定操作系统（如有）的主要的、必不可少的组件（内核、窗口系统等），或用来产生作品的编译器，或运行作品所需的目标代码解释器。
 
 The “Corresponding Source” for a work in object code form means all the source code needed to generate, install, and (for an executable work) run the object code and to modify the work, including scripts to control those activities. However, it does not include the work's System Libraries, or general-purpose tools or generally available free programs which are used unmodified in performing those activities but which are not part of the work. For example, Corresponding Source includes interface definition files associated with source files for the work, and the source code for shared libraries and dynamically linked subprograms that the work is specifically designed to require, such as by intimate data communication or control flow between those subprograms and other parts of the work.
+
 目标代码形式的作品，其“相应的源代码”是指生成 、安装、（对可执行作品来说）运行目标代码以及修改作品所需的全部源代码，包括控制上述活动的脚本。但是，其中不包含系统库、通用工具或者在未经修改的情况下为实施上述活动而使用的一般可获得的且不属于作品的一部分的自由程序。例如，相应的源代码包括与作品的源文件相关联的接口定义文件，以及作品明确依赖的共享库和动态链接子程序的源代码，诸如子程序与作品的其他部分之间存在密切的数据交换或控制流的情形。
 
 The Corresponding Source need not include anything that users can regenerate automatically from other parts of the Corresponding Source.
+
 相应的源代码不需要包括用户可以通过相应的源代码的其它部分自动生成的内容。
 
 The Corresponding Source for a work in source code form is that same work.
+
 作品相应的源代码如是源代码形式，其即等同于作品本身。
 
 ### 2. Basic Permissions.
 ### 2. 基本许可
 
 All rights granted under this License are granted for the term of copyright on the Program, and are irrevocable provided the stated conditions are met. This License explicitly affirms your unlimited permission to run the unmodified Program. The output from running a covered work is covered by this License only if the output, given its content, constitutes a covered work. This License acknowledges your rights of fair use or other equivalent, as provided by copyright law.
+
 根据本协议授予的所有权利的期限为程序的版权期限，此等授权在满足条件的情况下是不可撤销的。本协议明确确认你不受限制地运行未修改的程序的权利。仅在输出内容构成受保护的作品时，运行受保护的作品所产生的输出受本协议的约束。本协议承认你根据版权法律所享有的合理使用的权利以及其他等同的权利。
 
 ......
