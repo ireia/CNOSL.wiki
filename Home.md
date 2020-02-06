@@ -46,5 +46,6 @@ I provide the online review on the [wiki page](https://github.com/ireia/CNOSL/wi
 
 ------------
 
-Contact me:
-qinpengfei@debund.com
+Contact me if you have any suggestion or question:
+
+> qinpengfei@debund.com | Ireia
