@@ -156,4 +156,19 @@ When you convey a covered work, you waive any legal power to forbid circumventio
 
 当你转发受保护的作品时，你同意放弃任何禁止为行使本协议下与受保护的作品相关的权利而实施的规避技术措施行为的权利，并且你同意放弃以执行你和第三方所具有的禁止规避技术措施行为的法律权利为手段的任何限制用户对作品进行操作或修改的意图。
 
+### 4. Conveying Verbatim Copies.
+
+### 4. 转发未修改的副本
+
+You may convey verbatim copies of the Program's source code as you receive it, in any medium, provided that you conspicuously and appropriately publish on each copy an appropriate copyright notice; keep intact all notices stating that this License and any non-permissive terms added in accord with section 7 apply to the code; keep intact all notices of the absence of any warranty; and give all recipients a copy of this License along with the Program.
+
+你可以在收到程序源代码后通过任何形式转发未经修改的程序源代码的副本，但你须在每份副本中显眼而恰当地发布适当的版权声明；保留陈述本协议和根据本协议第7条适用于代码的任何非许可性条款的内容的完整声明。
+
+You may charge any price or no price for each copy that you convey, and you may offer support or warranty protection for a fee.
+
+你可以免费转发副本或者对转发的副本收取费用，也可以提供支持或保修以收取费用。
+
+
+
+
 ...translating...
