@@ -36,7 +36,7 @@ I intend to start this Project with the translation of [GNU General Public Licen
 I provide the online review on the [wiki page](https://github.com/ireia/CNOSL/wiki) of this Repository and .docx file for your convenience.
 
 ------------
-###Notice：
+### Notice：
 
 **Please noted that: you are free to share and adapt all Chinese texts and other original texts (hereinafter the Work) under this wiki, but you must give appropriate credit, provide a link to this wiki, and indicate if you modified the material and retain an indication of previous modifications while you share or adapt the Work. You must not use the Work or any material derived from the Work for commercial purposes unless otherwise agreed by me in written from.  If you adapt(remix, transform, or build upon) the Work, you must distribute your contributions under the same license as the original.**
 
