@@ -1,5 +1,6 @@
 # CN Open-source Lecenses | 中文开源协议
 可读且准确的开源协议中文翻译企划 | A Project on Readable and Accurate Open-source License Translation in Chinese.
+
 ------------
 
 ## Directory
