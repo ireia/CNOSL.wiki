@@ -3,7 +3,7 @@
 
 ------------
 
-## Directory
+## Directory | 目录
 ### GUN General Public License
 * GUN GPL v3:      
 >[EN&CN | 中英对照](https://github.com/ireia/CNOSL/wiki/GNU-General-Public-License-v3_EN&CN)&#160;&#160;&#160;&#160;
