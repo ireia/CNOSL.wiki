@@ -144,5 +144,16 @@ Conveying under any other circumstances is permitted solely under the conditions
 
 其他情形下的转发仅仅在符合下述的条件时才能被允许。禁止转授权；转授权因第10条的规定并不必要。
 
+3. Protecting Users' Legal Rights from Anti-Circumvention  Law.
+
+3. 针对反规避技术措施法律 的用户权利保护
+
+No covered work shall be deemed part of an effective technological measure under any applicable law fulfilling obligations under article 11 of the WIPO copyright treaty adopted on 20 December 1996, or similar laws prohibiting or restricting circumvention of such measures.
+
+受保护的作品不应被视为任何，履行12月20日通过的《WIPO版权条约》第11条所规定义务的准据法（所适用的法律）或者其他禁止或限制规避技术措施的相似法律下，有效的技术措施的一部分。
+
+When you convey a covered work, you waive any legal power to forbid circumvention of technological measures to the extent such circumvention is effected by exercising rights under this License with respect to the covered work, and you disclaim any intention to limit operation or modification of the work as a means of enforcing, against the work's users, your or third parties' legal rights to forbid circumvention of technological measures.
+
+当你转发受保护的作品时，你同意放弃任何禁止为行使本协议下与受保护的作品相关的权利而实施的规避技术措施行为的权利，并且你同意放弃以执行你和第三方所具有的禁止规避技术措施行为的法律权利为手段的任何限制用户对作品进行操作或修改的意图。
 
 ...translating...
