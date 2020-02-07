@@ -2,7 +2,7 @@
 -- 20200206 UPDATED --
 
 # GNU General Public License version 3
-## GUN通用公共许可协议 v3 （GPL v3）
+## GNU通用公共许可协议 v3 （GPL v3）
 ________________________________________
 GNU GENERAL PUBLIC LICENSE
 
@@ -13,7 +13,7 @@ Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>
 Everyone is permitted to copy and distribute verbatim copies of this license document (English version only), but changing it is not allowed.
 
 
-GUN GENERAL PUBLIC LICENSE - CHINESE VERSION
+GNU GENERAL PUBLIC LICENSE - CHINESE VERSION
 
 This Chinese translation applies CC BY-NC-SA 4.0 (Attribution-Non Commercial-Share Alike 4.0 International).
 
@@ -27,39 +27,39 @@ ________________________________________
 ### 引言
 
 The GNU General Public License is a free, copyleft license for software and other kinds of works.
-GUN通用公共许可协议（为方便阅读，以下简称“GPL协议”）是一种适用于软件和其他各类作品的自由且不可加以限制的 （copyleft）版权许可协议。
+GNU通用公共许可协议（为方便阅读，以下简称“GPL协议”）是一种适用于软件和其他各类作品的自由且不可加以限制的（copyleft）版权许可协议。
 
 The licenses for most software and other practical works are designed to take away your freedom to share and change the works. By contrast, the GNU General Public License is intended to guarantee your freedom to share and change all versions of a program--to make sure it remains free software for all its users. We, the Free Software Foundation, use the GNU General Public License for most of our software; it applies also to any other work released this way by its authors. You can apply it to your programs, too.
 
-大多数软件和其他作品的许可协议是以排除你分享和修改作品的权利为出发点进行设计的。与之相反，GPL协议意在保证你分享、修改一项程序的各个版本的自由——以保证这项程序对所有用户都是自由软件。我们自由软件基金会在自己的大部分软件中使用了GPL协议，GPL协议同样也适用于任何其他由作者以相同方式发布的作品。你也可以将GPL协议适用于你的程序。
+大多数软件和其他作品的许可协议是以排除分享和修改作品的权利为出发点进行设计的。与之相反，GPL协议意在保证分享、修改一项程序的各个版本的自由——以保证这个程序对所有用户都是自由软件。我们自由软件基金会在自己的大部分软件上使用了GPL协议，GPL协议同样也适用于任何其他由作者以此种方式发布的作品。你也可以将GPL协议适用于你的程序。
 
 When we speak of free software, we are referring to freedom, not price. Our General Public Licenses are designed to make sure that you have the freedom to distribute copies of free software (and charge for them if you wish), that you receive source code or can get it if you want it, that you can change the software or use pieces of it in new free programs, and that you know you can do these things.
 
-当我们在谈论free software（自由软件）的时候，这里的free的意思是自由，而不是免费。我们设计GPL协议即是为了确保你能够自由分发自由软件的副本（你可以为此收取费用），确保你能够收到源代码或者在需要的时候取得源代码，确保你能够修改软件或者在新的自由程序中使用其中的片段，并确保你能够确信自己有权做上述的事情。
+当我们在谈论free software（自由软件）的时候，这里的free是指自由，而不是免费。我们设计GPL协议即是为了确保你能够自由分发自由软件的副本（你可以为此收取费用）、收到源代码或者在需要的时候获取源代码、修改软件或者在新的自由程序中使用其中的片段，并保证你能够确信自己有权做上述的事情。
 
 To protect your rights, we need to prevent others from denying you these rights or asking you to surrender the rights. Therefore, you have certain responsibilities if you distribute copies of the software, or if you modify it: responsibilities to respect the freedom of others.
 
-为了保护你的权利，我们需要防止他人对这些权利进行否认，或者防止他人要求你放弃你的权利。因此，你在分发软件副本或者修改软件的时候，也应当负起尊重他人自由的责任。
+为了保护你的权利，我们需要避免他人拒绝承认你的权利或者要求你放弃自己的权利。因此，你在分发软件副本或者修改软件的时候，也应当负起尊重他人自由的责任。
 
 For example, if you distribute copies of such a program, whether gratis or for a fee, you must pass on to the recipients the same freedoms that you received. You must make sure that they, too, receive or can get the source code. And you must show them these terms so they know their rights.
 
-例如，如果你分发此类程序的副本，无论是否收费，你必须将你获得的自由同样地给予收到副本的人。你必须确保他人获得或者可以获得程序的源代码。同时你也必须向他们提供本协议的条款，使他们知晓自己的权利。
+例如，如果你分发此类程序的副本，无论是否收费，你必须给予收到副本的人与你同样的自由。你必须确保他人获得或者可以获得程序的源代码。同时你也必须向他们提供本协议的条款，使他们知晓自己的权利。
 
 Developers that use the GNU GPL protect your rights with two steps: (1) assert copyright on the software, and (2) offer you this License giving you legal permission to copy, distribute and/or modify it.
 
-使用GPL协议的开发者通过两步来保障你的权利：（1）申明软件版权（著作权 ）；以及（2）向你提供本许可协议以授予你复制、分发和/或修改该软件的合法许可。
+使用GPL协议的开发者通过两个步骤来保障你的权利：（1）申明软件版权；以及（2）向你提供本许可协议以授权你复制、分发和/或修改该软件的合法许可。
 
 For the developers' and authors' protection, the GPL clearly explains that there is no warranty for this free software. For both users' and authors' sake, the GPL requires that modified versions be marked as changed, so that their problems will not be attributed erroneously to authors of previous versions.
 
-对于开发者和作者的保护，GPL协议明确说明了该自由软件不存在任何保证。同时为了用户和作者，GPL协议要求修改后的版本应对修改进行标注，以免错误地将修改版的问题归咎于先前版本的作者。
+对于开发者和作者的保护，GPL协议明确说明了该自由软件不存在任何保证。同时为了用户和作者，GPL协议要求应对修改后的版本进行标注，以免错误地将修改版本的问题归咎于先前版本的作者。
 
 Some devices are designed to deny users access to install or run modified versions of the software inside them, although the manufacturer can do so. This is fundamentally incompatible with the aim of protecting users' freedom to change the software. The systematic pattern of such abuse occurs in the area of products for individuals to use, which is precisely where it is most unacceptable. Therefore, we have designed this version of the GPL to prohibit the practice for those products. If such problems arise substantially in other domains, we stand ready to extend this provision to those domains in future versions of the GPL, as needed to protect the freedom of users.
 
-即使生产厂商可以在设备中安装或运行软件的修改版本，但部分设备还是会拒绝用户在其中安装或运行修改版本软件的权限。这与我们保护的用户修改软件的自由这一目标是根本上相违背的。这种不当的系统模式发生在个人产品中的出现恰恰是最不能接受的。因此，我们设计了这一版本的GPL协议来禁止此类产品的做法。如果此类问题还发生在其他领域，我们也为保护用户自由之需，做好了在将来的GPL版本之中的条款扩展至这些领域的准备。
+尽管生产厂商可以在设备中安装或运行软件的修改版本，但是部分设备在设计上还是会拒绝用户在其中安装或运行修改版本软件的权限。这与我们保护用户修改软件自由的目标在根本上是矛盾的。这种不当的系统模式在个人产品中的出现恰恰是最无法接受的。因此，我们设计了这一版GPL协议来防止此类情况。如果此类问题还发生在其他领域，我们也为保护用户自由，做好了在将来的GPL条款中扩展这些领域的准备。
 
 Finally, every program is threatened constantly by software patents. States should not allow patents to restrict development and use of software on general-purpose computers, but in those that do, we wish to avoid the special danger that patents applied to a free program could make it effectively proprietary. To prevent this, the GPL assures that patents cannot be used to render the program non-free.
 
-最后，所有程序都持续面临着软件专利的威胁。国家不应该允许专利限制通用计算机软件的开发和使用，但在存在此类限制的情况下，我们希望避免适用于自由程序的专利可能导致该程序实际上变为专有化的特殊危险。为防止此类情况的发生，GPL协议确保了专利权无法使程序非自由化。
+最后，所有程序都面临着软件专利的持续威胁。国家不应该允许专利限制通用计算机软件的开发和使用，但是，在存在此类限制的国家，我们希望避免适用于自由程序的专利可能导致该程序实际上变为专有的特殊危险。为防止此类情况的发生，GPL协议确保了专利无法使程序非自由化。
 
 The precise terms and conditions for copying, distribution and modification follow.
 以下是关于复制、分发以及修改的详细条款和条件。
@@ -72,7 +72,7 @@ The precise terms and conditions for copying, distribution and modification foll
 
 “This License” refers to version 3 of the GNU General Public License.
 
-“本协议”是指GUN通用公共许可协议第3版。
+“本协议”是指GNU通用公共许可协议第3版。
 
 “Copyright” also means copyright-like laws that apply to other kinds of works, such as semiconductor masks.
 
