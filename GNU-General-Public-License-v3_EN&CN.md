@@ -162,13 +162,39 @@ When you convey a covered work, you waive any legal power to forbid circumventio
 
 You may convey verbatim copies of the Program's source code as you receive it, in any medium, provided that you conspicuously and appropriately publish on each copy an appropriate copyright notice; keep intact all notices stating that this License and any non-permissive terms added in accord with section 7 apply to the code; keep intact all notices of the absence of any warranty; and give all recipients a copy of this License along with the Program.
 
-你可以在收到程序源代码后通过任何形式转发未经修改的程序源代码的副本，但你须在每份副本中显眼而恰当地发布适当的版权声明；保留陈述本协议和根据本协议第7条适用于代码的任何非许可性条款的内容的完整声明。
+你可以在收到程序源代码后通过任何形式转发未经修改的程序源代码的副本，但你须在每份副本中显著而恰当地发布适当的版权声明；保留陈述本协议和根据本协议第7条适用于代码的任何非许可性条款的内容的完整声明。
 
 You may charge any price or no price for each copy that you convey, and you may offer support or warranty protection for a fee.
 
 你可以免费转发副本或者对转发的副本收取费用，也可以提供支持或保修以收取费用。
 
+### 5. Conveying Modified Source Versions.
+### 5. 转发修改后的源代码版本
 
+You may convey a work based on the Program, or the modifications to produce it from the Program, in the form of source code under the terms of section 4, provided that you also meet all of these conditions:
 
+你可以以第4条规定的源代码的形式，转发基于本程序的作品或其修改内容，但必须同时满足下列条件：
 
-...translating...
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a) The work must carry prominent notices stating that you modified it, and giving a relevant date.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a) 该作品须具有显著的声明，说明您对该作品进行了修改并提供修改相关的日期。
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) The work must carry prominent notices stating that it is released under this License and any conditions added under section 7. This requirement modifies the requirement in section 4 to “keep intact all notices”.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) 该作品须具有显著的声明，说明该作品是依据本协议以及根据第7条附加的条件进行发布的。本要求将把第4条所列的对应要求修改为“保留”完整保留所有声明。
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c) You must license the entire work, as a whole, under this License to anyone who comes into possession of a copy. This License will therefore apply, along with any applicable section 7 additional terms, to the whole of the work, and all its parts, regardless of how they are packaged. This License gives no permission to license the work in any other way, but it does not invalidate such permission if you have separately received it.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c) 你必须根据本协议将作品整体完整地许可给任何拥有其副本的人。本协议及其适用的任何根据本协议第7条附加的条款适用于整个作品和作品的所有部分，无论其如何封包。本协议不允许以任何其他方式许可该作品，但如果你单独接受了其他方式的许可，本协议并不当然导致该等许可无效。
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d) If the work has interactive user interfaces, each must display Appropriate Legal Notices; however, if the Program has interactive interfaces that do not display Appropriate Legal Notices, your work need not make them do so.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d) 如果该作品具有交互式用户界面，则每个用户界面均须显示适当的法律声明；但如果本程序具有交互式用户界面却不显示适当的法律声明，你的作品也无需进行显示。
+
+A compilation of a covered work with other separate and independent works, which are not by their nature extensions of the covered work, and which are not combined with it such as to form a larger program, in or on a volume of a storage or distribution medium, is called an “aggregate” if the compilation and its resulting copyright are not used to limit the access or legal rights of the compilation's users beyond what the individual works permit. Inclusion of a covered work in an aggregate does not cause this License to apply to the other parts of the aggregate.
+
+存储在存储空间或分发介质上的受保护的作品与其他独立的作品的汇编，同时其在性质上不是受保护的作品的扩展，并且没有与之相结合而构成更大的程序，如果该汇编及其产生的版权没有被用来超越其中的单体作品的许可对该汇编的用户的访问和法律权利进行限制，则称之为“聚合”。在聚合中包含受保护的作品并不会使本协议适用于该聚合的其他部分。
+
+***
+
+> **翻译中 | TRANSLATION IN PROGRESS......**
