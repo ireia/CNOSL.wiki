@@ -22,7 +22,7 @@
 > 翻译中的GPL协议中英对照版详见：[GNU General Public License v3 EN&CN](https://github.com/ireia/CNOSL/wiki/GNU-General-Public-License-v3--EN&CN)
 
   
-本Repository将直接提供开源协议翻译版本的.docx文件，并且在[wiki页面](https://github.com/ireia/CNOSL/wiki)上提供在线阅读。
+本Repository将直接提供开源协议翻译版本的.docx文件，并且在本页面提供在线阅读。
 
 ------------
 As currently presented, existing Chinese translations of various open-source licenses are really difficult to read, even if I speak Chinee Mandarin and I'm qualified PRC lawyer. Also, from the perspective of a legal professional, current Chinese texts of many licenses contain numerous mistakes and ambiguities.  
@@ -33,7 +33,7 @@ I intend to start this Project with the translation of [GNU General Public Licen
     
 > Bilingual version of GPLv3(English & Chinese), please see：[GNU General Public License v3 EN&CN](https://github.com/ireia/CNOSL/wiki/GNU-General-Public-License-v3--EN&CN)
 
-I provide the online review on the [wiki page](https://github.com/ireia/CNOSL/wiki) of this Repository and .docx file for your convenience.
+I provide the online review on this wiki， and .docx files are also provided for your convenience.
 
 ------------
 ### Notice：
