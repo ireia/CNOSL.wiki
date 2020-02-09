@@ -345,7 +345,7 @@ All other non-permissive additional terms are considered “further restrictions
 
 If you add terms to a covered work in accord with this section, you must place, in the relevant source files, a statement of the additional terms that apply to those files, or a notice indicating where to find the applicable terms.
 
-若你根据本条在受保护的作品中加入了条款，你必须在附加跳关适用的相关源文件中加入对附加条款的说明或者指明在何处找到所适用条款的通知。
+若你根据本条在受保护的作品中加入了条款，你必须在附加条款适用的相关源文件中加入对附加条款的说明或者指明在何处找到所适用条款的通知。
 
 Additional terms, permissive or non-permissive, may be stated in the form of a separately written license, or stated as exceptions; the above requirements apply either way.
 
