@@ -347,7 +347,7 @@ If you add terms to a covered work in accord with this section, you must place, 
 
 Additional terms, permissive or non-permissive, may be stated in the form of a separately written license, or stated as exceptions; the above requirements apply either way.
 
-不论是许可性附加条款还是非许可性附加条款，可以以单独的书面许可形式发布或者以例外情形进行说明；各方式均应符合上述的要求。
+不论是许可性还是非许可性，附加条款可以以单独的书面许可形式发布或者以例外情形进行说明；任何方式均应符合上述的要求。
 
 ***
 
