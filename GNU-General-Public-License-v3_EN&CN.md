@@ -351,6 +351,31 @@ Additional terms, permissive or non-permissive, may be stated in the form of a s
 
 不论是许可性还是非许可性，附加条款可以以单独的书面许可形式发布或者以例外情形进行说明；任何方式均应符合上述的要求。
 
+### 8. Termination.
+### 8. 终止
+You may not propagate or modify a covered work except as expressly provided under this License. Any attempt otherwise to propagate or modify it is void, and will automatically terminate your rights under this License (including any patent licenses granted under the third paragraph of section 11).
+
+除非明确经本协议允许，不得传播或修改受保护的作品。否则任何传播或修改受保护的作品的尝试均不合法，并将自动终止你在本协议下权利（包括任何根据第11条第3段授予的专利许可）。
+
+However, if you cease all violation of this License, then your license from a particular copyright holder is reinstated (a) provisionally, unless and until the copyright holder explicitly and finally terminates your license, and (b) permanently, if the copyright holder fails to notify you of the violation by some reasonable means prior to 60 days after the cessation.
+
+但是，如果你停止一切违反本协议的行为，你从特定著作权人处获得的许可 (a) 将会临时恢复，除非并直到著作权人最终明确终止你的许可，和(b) 在著作权人在你停止违反协议后的60日内未通过合理方式通知你的违反协议的情况下，将会永久恢复。
+
+Moreover, your license from a particular copyright holder is reinstated permanently if the copyright holder notifies you of the violation by some reasonable means, this is the first time you have received notice of violation of this License (for any work) from that copyright holder, and you cure the violation prior to 30 days after your receipt of the notice.
+
+此外，你从特定著作权人处获得的许可在著作权人通过合理方式通知你违反协议的情况，即你从著作权人处首次收到违反本协议的通知（对任意作品），你应当在收到通知后的30天内纠正违反协议的行为。
+
+Termination of your rights under this section does not terminate the licenses of parties who have received copies or rights from you under this License. If your rights have been terminated and not permanently reinstated, you do not qualify to receive new licenses for the same material under section 10.
+
+根据本条终止协议并不会终止根据本协议从你处收到副本或授权的当事人之间的许可协议。如果你的权利已被终止且没有永久恢复，你则失去根据第10条接收同样材料的新的许可的资格。
+
+### 9. Acceptance Not Required for Having Copies.
+
+### 9. 持有副本无需进行承诺
+You are not required to accept this License in order to receive or run a copy of the Program. Ancillary propagation of a covered work occurring solely as a consequence of using peer-to-peer transmission to receive a copy likewise does not require acceptance. However, nothing other than this License grants you permission to propagate or modify any covered work. These actions infringe copyright if you do not accept this License. Therefore, by modifying or propagating a covered work, you indicate your acceptance of this License to do so.
+
+你无需接受本协议即可接收或运行程序的副本。仅在由于在使用点对点传输来接收副本时而发生的对受保护的作品的辅助传播情况下，亦无需对本协议进行接受。但是，只有本协议才能授予你传播或修改任何受保护的作品的权利。你在不接受本协议的情况下传播或修改任何受保护的作品的行为，将构成著作权侵权。因此，若你修改或传播受保护的作品，则表示你同意接受本协议的约束。
+
 ***
 
 > **翻译中 | TRANSLATION IN PROGRESS......**
