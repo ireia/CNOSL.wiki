@@ -22,10 +22,13 @@
 
 请大家不要吝惜批评和指正，在[Issues](https://github.com/ireia/CNOSL/issues)页面中为我指出上述问题，当然，也可以发邮件联系我，邮件地址在本页面的最下方。
 
-------------
+***
+
 ### Notice：
 
-**Please noted that: you are free to share and adapt all Chinese texts and other original texts (hereinafter the Work) under this wiki, but you must give appropriate credit, provide a link to this wiki, and indicate if you modified the material and retain an indication of previous modifications while you share or adapt the Work. You must not use the Work or any material derived from the Work for commercial purposes unless otherwise agreed by me in written from.  If you adapt(remix, transform, or build upon) the Work, you must distribute your contributions under the same license as the original.**
+
+
+**Please noted that: you are free to share and adapt all Chinese texts and other original texts (hereinafter the Work) under this wiki, but you must give appropriate credit, provide a link to this wiki, and indicate if you modified the material and retain an indication of previous modifications while you share or adapt the Work. You must not use the Work or any material derived from the Work for commercial purposes unless otherwise agreed by me in written form.  If you adapt(remix, transform, or build upon) the Work, you must distribute your contributions under the same license as the original.**
 
 **All Chinese texts and other original texts under this repository apply [CC BY-NC-SA 4.0 (Attribution-Non Commercial-Share Alike 4.0 International)](https://creativecommons.org/licenses/by-nc-sa/4.0/).**
 
