@@ -284,6 +284,7 @@ A “User Product” is either (1) a “consumer product”, which means any tan
 “用户产品（User Product）”是指(1) “消费产品”，即任何通常用于个人、家庭或者生活目的有形个人财产，或者(2)任何为在住宅中使用而设计或销售的物品。在判断一款产品是否属于消费产品时，存疑的情形应按照扩大消费产品覆盖范围的倾向进行决定。对于特定用户收到的特定产品，“通常用于”是指对该类产品典型的或常见的使用，不论该特定用户的状态或其实际使用、预期使用或被要求使用该产品的方式是怎样的。无论产品是否具有实质上的商业、工业或者非消费者用途，这些用途均不影响对消费产品的判断，除非前述用途代表了该产品唯一且重要的使用方式。
 
 “Installation Information” for a User Product means any methods, procedures, authorization keys, or other information required to install and execute modified versions of a covered work in that User Product from a modified version of its Corresponding Source. The information must suffice to ensure that the continued functioning of the modified object code is in no case prevented or interfered with solely because modification has been made.
+
 用户产品的“安装信息（Installation Information）”是指任何方法、流程、授权密钥或其他在该用户产品中通过相应的源码的修改版安装和执行修改版受保护的作品的信息。该信息必须足以确保修改后的目标代码能够在持续工作中不会单纯因修改而被阻止或干扰。
 
 If you convey an object code work under this section in, or with, or specifically for use in, a User Product, and the conveying occurs as part of a transaction in which the right of possession and use of the User Product is transferred to the recipient in perpetuity or for a fixed term (regardless of how the transaction is characterized), the Corresponding Source conveyed under this section must be accompanied by the Installation Information. But this requirement does not apply if neither you nor any third party retains the ability to install modified object code on the User Product (for example, the work has been installed in ROM).
@@ -291,6 +292,7 @@ If you convey an object code work under this section in, or with, or specificall
 如果你根据本条转发在用户产品中的、随同用户产品的或者专门用于用户产品的目标代码作品，并且该转发作为交易的一部分会使用户产品的占有权和使用权在在一定期限内或永久转让给接收者（无论该交易是如何描述的），根据本条所转发的相应的源码必须具有安装信息。但是，此要求在你或任何第三方都不具有在用户产品上安装修改版的目标代码的能力的情况下并不适用（例如作品被安装在ROM上的情况）。
 
 The requirement to provide Installation Information does not include a requirement to continue to provide support service, warranty, or updates for a work that has been modified or installed by the recipient, or for the User Product in which it has been modified or installed. Access to a network may be denied when the modification itself materially and adversely affects the operation of the network or violates the rules and protocols for communication across the network.
+
 提供安装信息这一要求中并不包括继续为接收者已修改或安装的作品或用户产品提供支持服务、保修或者更新的要求。当所做的修改本身对网络运行造成实质且负面的影响或者违反了网络通信协议和规则时，可以拒绝其网络访问。
 
 Corresponding Source conveyed, and Installation Information provided, in accord with this section must be in a format that is publicly documented (and with an implementation available to the public in source code form), and must require no special password or key for unpacking, reading or copying.
@@ -315,11 +317,11 @@ Notwithstanding any other provision of this License, for material you add to a c
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a) Disclaiming warranty or limiting liability differently from the terms of sections 15 and 16 of this License; or
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;放弃保证或者以不同于第15、16条的方式限制责任；或者
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a) 放弃保证或者以不同于第15、16条的方式限制责任；或者
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) Requiring preservation of specified reasonable legal notices or author attributions in that material or in the Appropriate Legal Notices displayed by works containing it; or
 
-要求在该材料或者子啊包含材料的作品所展示的适当的法律声明中保留合理的特定法律声明或者作者署名；或者
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) 要求在该材料或者子啊包含材料的作品所展示的适当的法律声明中保留合理的特定法律声明或者作者署名；或者
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c) Prohibiting misrepresentation of the origin of that material, or requiring that modified versions of such material be marked in reasonable ways as different from the original version; or
 
