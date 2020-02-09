@@ -352,7 +352,9 @@ Additional terms, permissive or non-permissive, may be stated in the form of a s
 不论是许可性还是非许可性，附加条款可以以单独的书面许可形式发布或者以例外情形进行说明；任何方式均应符合上述的要求。
 
 ### 8. Termination.
+
 ### 8. 终止
+
 You may not propagate or modify a covered work except as expressly provided under this License. Any attempt otherwise to propagate or modify it is void, and will automatically terminate your rights under this License (including any patent licenses granted under the third paragraph of section 11).
 
 除非明确经本协议允许，不得传播或修改受保护的作品。否则任何传播或修改受保护的作品的尝试均不合法，并将自动终止你在本协议下权利（包括任何根据第11条第3段授予的专利许可）。
@@ -372,6 +374,7 @@ Termination of your rights under this section does not terminate the licenses of
 ### 9. Acceptance Not Required for Having Copies.
 
 ### 9. 持有副本无需进行承诺
+
 You are not required to accept this License in order to receive or run a copy of the Program. Ancillary propagation of a covered work occurring solely as a consequence of using peer-to-peer transmission to receive a copy likewise does not require acceptance. However, nothing other than this License grants you permission to propagate or modify any covered work. These actions infringe copyright if you do not accept this License. Therefore, by modifying or propagating a covered work, you indicate your acceptance of this License to do so.
 
 你无需接受本协议即可接收或运行程序的副本。仅在由于在使用点对点传输来接收副本时而发生的对受保护的作品的辅助传播情况下，亦无需对本协议进行接受。但是，只有本协议才能授予你传播或修改任何受保护的作品的权利。你在不接受本协议的情况下传播或修改任何受保护的作品的行为，将构成著作权侵权。因此，若你修改或传播受保护的作品，则表示你同意接受本协议的约束。
