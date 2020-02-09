@@ -247,6 +247,107 @@ Corresponding Source conveyed, and Installation Information provided, in accord 
 
 根据本条所转发的相应的源码以及所提供的安装信息必须采用有公开记录的格式（并伴有公众可以取得的源代码形式的工具），且不得对解压、读取或复制设置密码或密钥。
 
+### 6. Conveying Non-Source Forms.
+
+### 6. 以非源代码形式转发
+
+You may convey a covered work in object code form under the terms of sections 4 and 5, provided that you also convey the machine-readable Corresponding Source under the terms of this License, in one of these ways:
+
+你可以根据本协议第4条和第5条的规定转发目标代码形式的受保护的作品，但你必须同时根据本协议转发及其可读的相应的源码，此等转发需符合下列方式之一：
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a) Convey the object code in, or embodied in, a physical product (including a physical distribution medium), accompanied by the Corresponding Source fixed on a durable physical medium customarily used for software interchange.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a) 转发收录在实体产品（包括实体的分发媒介）中的目标代码，并附带固定在常用于软件交换的耐用型物理介质上的相应的源码。
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) Convey the object code in, or embodied in, a physical product (including a physical distribution medium), accompanied by a written offer, valid for at least three years and valid for as long as you offer spare parts or customer support for that product model, to give anyone who possesses the object code either (1) a copy of the Corresponding Source for all the software in the product that is covered by this License, on a durable physical medium customarily used for software interchange, for a price no more than your reasonable cost of physically performing this conveying of source, or (2) access to copy the Corresponding Source from a network server at no charge.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) 转发收录在实体产品（包括实体的分发媒介）中的目标代码，并附带一份书面要约，该书面要约应给予任何持有该目标代码的主体(1)以不高于你实际进行源码转发的合理成本的价格，一份产品中所有受本协议约束的软件的相应的源码的副本，此副本应储存与常用于软件交换的耐用型物理介质之上，或者(2)对相应的源码的免费的网络服务器访问；此要约在你提为该产品型号提供备件或客户支持期间持续有效且有效期至少为三年。
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c) Convey individual copies of the object code with a copy of the written offer to provide the Corresponding Source. This alternative is allowed only occasionally and noncommercially, and only if you received the object code with such an offer, in accord with subsection 6b.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c) 转发单独的目标代码的副本并附带一份提供相应的源码的书面要约副本。此选项仅能在偶尔性的且非商业性的情况下才能被允许，并且目标代码所附的要约应符合第6b条的要求。
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c)d) Convey the object code by offering access from a designated place (gratis or for a charge), and offer equivalent access to the Corresponding Source in the same way through the same place at no further charge. You need not require recipients to copy the Corresponding Source along with the object code. If the place to copy the object code is a network server, the Corresponding Source may be on a different server (operated by you or a third party) that supports equivalent copying facilities, provided you maintain clear directions next to the object code saying where to find the Corresponding Source. Regardless of what server hosts the Corresponding Source, you remain obligated to ensure that it is available for as long as needed to satisfy these requirements.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d) 通过从指定的地点提供访问（免费或付费）来转发目标代码，并以相同的方式从同一地点提供对相应的源码提供同等的访问，提供对应的源码不得收取额外费用。你无需要求接收者同时复制目标代码和相应的源码。如果复制目标代码的地点是网络服务器，在你于目标代码旁设置清晰指引并说明在哪里可以或许相应的源码的前提下，你可以将相应的源码储存在另一台支持同样的复制功能呢的服务器上(该服务器由你而非第三方运营)。无论在任何服务器托管相应的源码，你都有义务保证它在为满足这些要求所需的期间内是可用的。
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e) Convey the object code using peer-to-peer transmission, provided you inform other peers where the object code and Corresponding Source of the work are being offered to the general public at no charge under subsection 6d.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e) 使用点对点（p2p）传输转发目标代码，但你必须根据第6d条将你在何处向一般公众免费提供作品的目标代码和相应的源码的信息通知给其他节点。
+
+A separable portion of the object code, whose source code is excluded from the Corresponding Source as a System Library, need not be included in conveying the object code work.
+
+目标代码的可分割部分，即其源代码作为系统库被排除于相应的源码的部分，在转发时需包含在目标代码作品之中。
+
+A “User Product” is either (1) a “consumer product”, which means any tangible personal property which is normally used for personal, family, or household purposes, or (2) anything designed or sold for incorporation into a dwelling. In determining whether a product is a consumer product, doubtful cases shall be resolved in favor of coverage. For a particular product received by a particular user, “normally used” refers to a typical or common use of that class of product, regardless of the status of the particular user or of the way in which the particular user actually uses, or expects or is expected to use, the product. A product is a consumer product regardless of whether the product has substantial commercial, industrial or non-consumer uses, unless such uses represent the only significant mode of use of the product.
+
+“用户产品（User Product）”是指(1) “消费产品”，即任何通常用于个人、家庭或者生活目的有形个人财产，或者(2)任何为在住宅中使用而设计或销售的物品。在判断一款产品是否属于消费产品时，存疑的情形应按照扩大消费产品覆盖范围的倾向进行决定。对于特定用户收到的特定产品，“通常用于”是指对该类产品典型的或常见的使用，不论该特定用户的状态或其实际使用、预期使用或被要求使用该产品的方式是怎样的。无论产品是否具有实质上的商业、工业或者非消费者用途，这些用途均不影响对消费产品的判断，除非前述用途代表了该产品唯一且重要的使用方式。
+
+“Installation Information” for a User Product means any methods, procedures, authorization keys, or other information required to install and execute modified versions of a covered work in that User Product from a modified version of its Corresponding Source. The information must suffice to ensure that the continued functioning of the modified object code is in no case prevented or interfered with solely because modification has been made.
+用户产品的“安装信息（Installation Information）”是指任何方法、流程、授权密钥或其他在该用户产品中通过相应的源码的修改版安装和执行修改版受保护的作品的信息。该信息必须足以确保修改后的目标代码能够在持续工作中不会单纯因修改而被阻止或干扰。
+
+If you convey an object code work under this section in, or with, or specifically for use in, a User Product, and the conveying occurs as part of a transaction in which the right of possession and use of the User Product is transferred to the recipient in perpetuity or for a fixed term (regardless of how the transaction is characterized), the Corresponding Source conveyed under this section must be accompanied by the Installation Information. But this requirement does not apply if neither you nor any third party retains the ability to install modified object code on the User Product (for example, the work has been installed in ROM).
+
+如果你根据本条转发在用户产品中的、随同用户产品的或者专门用于用户产品的目标代码作品，并且该转发作为交易的一部分会使用户产品的占有权和使用权在在一定期限内或永久转让给接收者（无论该交易是如何描述的），根据本条所转发的相应的源码必须具有安装信息。但是，此要求在你或任何第三方都不具有在用户产品上安装修改版的目标代码的能力的情况下并不适用（例如作品被安装在ROM上的情况）。
+
+The requirement to provide Installation Information does not include a requirement to continue to provide support service, warranty, or updates for a work that has been modified or installed by the recipient, or for the User Product in which it has been modified or installed. Access to a network may be denied when the modification itself materially and adversely affects the operation of the network or violates the rules and protocols for communication across the network.
+提供安装信息这一要求中并不包括继续为接收者已修改或安装的作品或用户产品提供支持服务、保修或者更新的要求。当所做的修改本身对网络运行造成实质且负面的影响或者违反了网络通信协议和规则时，可以拒绝其网络访问。
+
+Corresponding Source conveyed, and Installation Information provided, in accord with this section must be in a format that is publicly documented (and with an implementation available to the public in source code form), and must require no special password or key for unpacking, reading or copying.
+
+根据本条所转发的相应的源码以及所提供的安装信息必须采用有公开记录的格式（并伴有公众可以取得的源代码形式的工具），且不得对解压、读取或复制设置密码或密钥。
+
+### 7. Additional Terms.
+
+### 7. 附加条款
+
+“Additional permissions” are terms that supplement the terms of this License by making exceptions from one or more of its conditions. Additional permissions that are applicable to the entire Program shall be treated as though they were included in this License, to the extent that they are valid under applicable law. If additional permissions apply only to part of the Program, that part may be used separately under those permissions, but the entire Program remains governed by this License without regard to the additional permissions.
+
+“附加许可（additional permissions）”是指对本协议的一个或多个条件设置例外的补充性条款。适用于整个程序的附加条款，在根据本协议有效的情况下应当被视为本协议的一部分。如果附加许可仅适用于部分程序，则该部分可单独在这些许可下使用，但整个程序仍受本协议的约束，而不考虑附加许可。
+
+When you convey a copy of a covered work, you may at your option remove any additional permissions from that copy, or from any part of it. (Additional permissions may be written to require their own removal in certain cases when you modify the work.) You may place additional permissions on material, added by you to a covered work, for which you have or can give appropriate copyright permission.
+
+在你传播受保护的作品副本时，你可以选择从副本或其部分中移除任何附加许可。（附加许可可以要求你在特定情况下将其移除）对于你添加至受保护的作品的材料，如果你拥有这些材料或有权授予这些材料版权许可，你则可以对这些材料增添附加许可。
+
+Notwithstanding any other provision of this License, for material you add to a covered work, you may (if authorized by the copyright holders of that material) supplement the terms of this License with terms:
+
+即使本协议其他任何条款另有规定，你可以（如果经该材料著作权人授权）对本协议条款进行以下补充：
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a) Disclaiming warranty or limiting liability differently from the terms of sections 15 and 16 of this License; or
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;放弃保证或者以不同于第15、16条的方式限制责任；或者
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) Requiring preservation of specified reasonable legal notices or author attributions in that material or in the Appropriate Legal Notices displayed by works containing it; or
+
+要求在该材料或者子啊包含材料的作品所展示的适当的法律声明中保留合理的特定法律声明或者作者署名；或者
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c) Prohibiting misrepresentation of the origin of that material, or requiring that modified versions of such material be marked in reasonable ways as different from the original version; or
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c) 禁止对该材料来源的不当陈述，或者要求该材料修改后的版本对其与不同于原版做出合理的标注；或者
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d) Limiting the use for publicity purposes of names of licensors or authors of the material; or
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d) 限制以宣传为目的使用该材料授权者或作者的名称；或者
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e) Declining to grant rights under trademark law for use of some trade names, trademarks, or service marks; or
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e) 拒绝授予根据商标法授予商号、商标或者服务表示的权利；或者
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;f) Requiring indemnification of licensors and authors of that material by anyone who conveys the material (or modified versions of it) with contractual assumptions of liability to the recipient, for any liability that these contractual assumptions directly impose on those licensors and authors.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;f) 在按照合同约定接收者负有责任的情况下，要求任何转发该材料（或者其修改版）的人向授权者和作者向进行赔偿，以免这些合同规定直接对授权者和作者施以任何责任。
+
+All other non-permissive additional terms are considered “further restrictions” within the meaning of section 10. If the Program as you received it, or any part of it, contains a notice stating that it is governed by this License along with a term that is a further restriction, you may remove that term. If a license document contains a further restriction but permits relicensing or conveying under this License, you may add to a covered work material governed by the terms of that license document, provided that the further restriction does not survive such relicensing or conveying.
+
+其他所有非许可性附加条款，均属于第10条所规定的“其他限制”。在你收到程序或部分程序的声明中，如果除了说明程序受本协议约束外还含有其他限制，你则可以移除该等条款。如果一份许可文件中含有其他限制但却允许再许可或根据本协议进行转发的，你可以向受保护的作品中添加受此许可文件条款约束的其他材料，但应当在再许可或转发时移除其他限制。
+
+If you add terms to a covered work in accord with this section, you must place, in the relevant source files, a statement of the additional terms that apply to those files, or a notice indicating where to find the applicable terms.
+
+若你根据本条在受保护的作品中加入了条款，你必须在附加跳关适用的相关源文件中加入对附加条款的说明或者指明在何处找到所适用条款的通知。
+
+Additional terms, permissive or non-permissive, may be stated in the form of a separately written license, or stated as exceptions; the above requirements apply either way.
+
+不论是许可性附加条款还是非许可性附加条款，可以以单独的书面许可形式发布或者以例外情形进行说明；各方式均应符合上述的要求。
 
 ***
 
