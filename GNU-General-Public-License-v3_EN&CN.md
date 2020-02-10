@@ -1,6 +1,4 @@
 
--- 20200209 UPDATED --
-
 # GNU General Public License version 3
 ## GNU通用公共许可协议 v3 （GPL v3）
 ________________________________________
@@ -12,14 +10,15 @@ Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>
 
 Everyone is permitted to copy and distribute verbatim copies of this license document (English version only), but changing it is not allowed.
 
+***
 
-GNU GENERAL PUBLIC LICENSE - CHINESE VERSION
-
-This Chinese translation applies CC BY-NC-SA 4.0 (Attribution-Non Commercial-Share Alike 4.0 International).
+This Chinese translation applies CC BY-NC-SA 4.0 (Attribution-Non Commercial-Share Alike 4.0 International). 
 
 本中文翻译文本适用CC BY-NC-SA 4.0协议。
 
-Author: Qin Pengfei | qinpengfei@debund.com
+作者（译文） | Author(Chinese Translation): 
+
+Qin Pengfei | chinpengfei@outlook.com
 
 ________________________________________
 
@@ -470,7 +469,7 @@ Later license versions may give you additional or different permissions. However
 
 THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY APPLICABLE LAW. EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT HOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM “AS IS” WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM IS WITH YOU. SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
 
-**在所适用的法律允许的范围内，本程序不存在任何的保证。除非另有书面声明，著作权人和/或其他当事人“现以”不做出任何种类的、明示或默示的保证的方式提供本程序，包括但不限于对可销售型和特定目的的适用性的默示保证。本程序质量与性能的一切风险均应由你自行承担。如果程序被证明有缺陷，您应承担所有必要的维护、修理或修正费用。**
+**在所适用的法律允许的范围内，本程序不存在任何的保证。除非另有书面声明，著作权人和/或其他当事人“现以”不做出任何种类的、明示或默示的保证的方式提供本程序，包括但不限于对可销售性和适用于特定目的的默示保证。本程序质量与性能的一切风险均应由你自行承担。如果程序被证明有缺陷，您应承担所有必要的维护、修理或修正费用。**
 
 ### 16. Limitation of Liability.
 
@@ -492,7 +491,84 @@ END OF TERMS AND CONDITIONS
 
 以下无正文
 
-
 ***
 
-> **正文翻译已完成，附件的翻译将会尽快更新**
+### How to Apply These Terms to Your New Programs
+
+### 如何将上述条款适用于你的新程序中
+
+If you develop a new program, and you want it to be of the greatest possible use to the public, the best way to achieve this is to make it free software which everyone can redistribute and change under these terms.
+
+如果你开发了一个新程序，并希望它尽最大限度为公众所使用，最好的办法就是使你的程序成为任何人可以根据本协议再分发和修改的自由软件。
+
+To do so, attach the following notices to the program. It is safest to attach them to the start of each source file to most effectively state the exclusion of warranty; and each file should have at least the “copyright” line and a pointer to where the full notice is found.
+
+为此，可以在程序中附上以下声明。将声明附每个源文件的开头以有效做出免责说明是最保险的做法；并且每个文件应该有一行版权声明行，并指向可以找到完整声明的页面。
+
+>    <one line to give the program's name and a brief idea of what it does.>
+>    Copyright (C) <year>  <name of author>
+>
+>    This program is free software: you can redistribute it and/or modify
+>    it under the terms of the GNU General Public License as published by
+>    the Free Software Foundation, either version 3 of the License, or
+>    (at your option) any later version.
+>
+>    This program is distributed in the hope that it will be useful,
+>    but WITHOUT ANY WARRANTY; without even the implied warranty of
+>    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+>    GNU General Public License for more details.
+>
+>    You should have received a copy of the GNU General Public License
+>    along with this program.  If not, see <http://www.gnu.org/licenses/>.
+
+>    <在本行写明程序名称及程序功能简介>
+>    Copyright (C) <年份>  <作者名称>
+>
+>    本程序为自由软件：你可以根据自由软件基金会发布的
+>    GNU通用公共许可协议第三版或者更新的版本（任选）
+>    的规定对本程序进行再分发和/或修改。 
+>
+>    我们希望分发的这款程序对你是有用的，但是我们不提
+>    供任何保证；也不提供任何对可销售性和适用于特定目
+>    的的默示保证。详情请查阅GNU通用公共许可协议。
+>
+>    你应已随同本程序收到一份GNU通用公共许可协议的副本，
+>    如未收到，请查阅<http://www.gnu.org/licenses/>
+
+
+Also add information on how to contact you by electronic and paper mail.
+
+你也可以将你的联系信息放在电子或纸质的邮件中。
+
+If the program does terminal interaction, make it output a short notice like this when it starts in an interactive mode:
+
+如果程序会进行终端交互，当程序在交互模式下启动时，让程序输出如下简短声明：
+
+>    <program>  Copyright (C) <year>  <name of author>
+>    
+>    This program comes with ABSOLUTELY NO WARRANTY; for details type 'show w'.
+>    This is free software, and you are welcome to redistribute it
+>    under certain conditions; type 'show c' for details.
+
+
+>    <程序名称>  Copyright (C) <年份>  <作者名称 >
+>
+>    本程序绝不提供保证；更多详情请输入'show w'查看。
+>    这是一款自由软件，欢迎你在符合特定条件的情况下对
+>    本程序进行再分发；更多详情请输入'show c'查看.
+
+The hypothetical commands 'show w' and 'show c' should show the appropriate parts of the General Public License. Of course, your program's commands might be different; for a GUI interface, you would use an “about box”.
+
+上面的声明假定 “ show w”和“ show c” 命令会显GPL协议的相应部分。 当然，你的程序中的命令可以是不同的；在GUI界面中，你可以使用“关于”选项。
+
+You should also get your employer (if you work as a programmer) or school, if any, to sign a “copyright disclaimer” for the program, if necessary. For more information on this, and how to apply and follow the GNU GPL, see <http://www.gnu.org/licenses/>.
+
+如有必要，你还应当让你的雇主（如果你是受雇的程序员）或学校，如有，签署一份“放弃版权声明”。关于这一点的更多详情，以及如何使用和遵守GNU GPL协议，请参考<http://www.gnu.org/licenses/>。
+
+
+The GNU General Public License does not permit incorporating your program into proprietary programs. If your program is a subroutine library, you may consider it more useful to permit linking proprietary applications with the library. If this is what you want to do, use the GNU Lesser General Public License instead of this License. But first, please read <http://www.gnu.org/philosophy/why-not-lgpl.html>.
+
+本GNU通用公共许可协议不允许将你的程序并入专有程序的行为。 如果你的程序是一个子程序库，更好的考虑是允许专有应用程序与该库进行链接，如果你确实希望允许此种情况，可以使用GNU Lesser General Public License（GNU较宽松通用公共许可协议，LGPL）而非本协议。但还请事先查阅<http://www.gnu.org/philosophy/why-not-lgpl.html>。
+
+***
+COMPLETE TEXTS: 20200210  revision
