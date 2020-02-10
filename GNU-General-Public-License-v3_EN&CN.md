@@ -320,7 +320,7 @@ Notwithstanding any other provision of this License, for material you add to a c
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) Requiring preservation of specified reasonable legal notices or author attributions in that material or in the Appropriate Legal Notices displayed by works containing it; or
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) 要求在该材料或者子啊包含材料的作品所展示的适当的法律声明中保留合理的特定法律声明或者作者署名；或者
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) 要求在该材料或者在包含材料的作品所展示的适当的法律声明中保留合理的特定法律声明或者作者署名；或者
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c) Prohibiting misrepresentation of the origin of that material, or requiring that modified versions of such material be marked in reasonable ways as different from the original version; or
 
@@ -503,7 +503,7 @@ If you develop a new program, and you want it to be of the greatest possible use
 
 To do so, attach the following notices to the program. It is safest to attach them to the start of each source file to most effectively state the exclusion of warranty; and each file should have at least the “copyright” line and a pointer to where the full notice is found.
 
-为此，可以在程序中附上以下声明。将声明附每个源文件的开头以有效做出免责说明是最保险的做法；并且每个文件应该有一行版权声明行，并指向可以找到完整声明的页面。
+为此，可以在程序中附上以下声明。将声明附在每个源文件的开头以有效做出免责说明是最保险的做法；并且每个文件应该有一行版权声明行，并指向可以找到完整声明的页面。
 
 >    <one line to give the program's name and a brief idea of what it does.>
 >    Copyright (C) <year>  <name of author>
@@ -559,7 +559,7 @@ If the program does terminal interaction, make it output a short notice like thi
 
 The hypothetical commands 'show w' and 'show c' should show the appropriate parts of the General Public License. Of course, your program's commands might be different; for a GUI interface, you would use an “about box”.
 
-上面的声明假定 “ show w”和“ show c” 命令会显GPL协议的相应部分。 当然，你的程序中的命令可以是不同的；在GUI界面中，你可以使用“关于”选项。
+上面的声明假定 “ show w”和“ show c” 命令会显示GPL协议的相应部分。 当然，你的程序中的命令可以是不同的；在GUI界面中，你可以使用“关于”选项。
 
 You should also get your employer (if you work as a programmer) or school, if any, to sign a “copyright disclaimer” for the program, if necessary. For more information on this, and how to apply and follow the GNU GPL, see <http://www.gnu.org/licenses/>.
 
