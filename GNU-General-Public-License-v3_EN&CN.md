@@ -379,6 +379,120 @@ You are not required to accept this License in order to receive or run a copy of
 
 你无需接受本协议即可接收或运行程序的副本。仅在由于在使用点对点传输来接收副本时而发生的对受保护的作品的辅助传播情况下，亦无需对本协议进行接受。但是，只有本协议才能授予你传播或修改任何受保护的作品的权利。你在不接受本协议的情况下传播或修改任何受保护的作品的行为，将构成著作权侵权。因此，若你修改或传播受保护的作品，则表示你同意接受本协议的约束。
 
+### 10. Automatic Licensing of Downstream Recipients.
+
+### 10. 对下游接收者的自动授权
+
+Each time you convey a covered work, the recipient automatically receives a license from the original licensors, to run, modify and propagate that work, subject to this License. You are not responsible for enforcing compliance by third parties with this License.
+
+当你转发受保护的作品时，接收者会根据本协议从原始授权者处自动获得运行、修改和传播该作品的许可。你不需要对第三方就本协议的合规负责。
+
+An “entity transaction” is a transaction transferring control of an organization, or substantially all assets of one, or subdividing an organization, or merging organizations. If propagation of a covered work results from an entity transaction, each party to that transaction who receives a copy of the work also receives whatever licenses to the work the party's predecessor in interest had or could give under the previous paragraph, plus a right to possession of the Corresponding Source of the work from the predecessor in interest, if the predecessor has it or can get it with reasonable efforts.
+
+“实体交易（entity transaction）”是指转让一个组织的控制权或者大体上的全部资产，亦或是组织的分立合并。如果受保护的作品因实体交易传播，该实体交易中收到作品副本的当事方也会获得在前利益相关者（predecessor in interest）所具有的或者能够根据前一段的内容所给予的对该作品的许可，另外，如果在前利益相关者持有或通过合理的努力能够获得作品相应的源码，该实体交易中收到作品副本的当事方则拥有从在前利益相关者处获得作品相应的源码的权利。
+
+You may not impose any further restrictions on the exercise of the rights granted or affirmed under this License. For example, you may not impose a license fee, royalty, or other charge for exercise of rights granted under this License, and you may not initiate litigation (including a cross-claim or counterclaim in a lawsuit) alleging that any patent claim is infringed by making, using, selling, offering for sale, or importing the Program or any portion of it.
+
+你不得对根据本协议所授予或肯定的权利的实行施以任何进一步限制。例如，你不得因他人行使本许可下授予的权利而收取许可费、版税或其他费用，并且不得以制造、使用、销售、许诺销售或者进口程序或程序的任何部分侵犯专利权利要求为由提起诉讼（包括在诉讼中提起交叉诉讼或反诉）。
+
+### 11. Patents.
+
+### 11. 专利
+
+A “contributor” is a copyright holder who authorizes use under this License of the Program or a work on which the Program is based. The work thus licensed is called the contributor's “contributor version”.
+A contributor's “essential patent claims” are all patent claims owned or controlled by the contributor, whether already acquired or hereafter acquired, that would be infringed by some manner, permitted by this License, of making, using, or selling its contributor version, but do not include claims that would be infringed only as a consequence of further modification of the contributor version. For purposes of this definition, “control” includes the right to grant patent sublicenses in a manner consistent with the requirements of this License.
+
+“贡献者（contributor）”是指根据本协议对程序或者程序所依赖的作品进行使用授权的著作权人。因此，这样的授权作品被称为贡献者的“贡献者版本（contributor version）”。贡献者的“基本专利权利要求”是指贡献者所有或控制的，可能会被本协议所允许的制造、使用或销售其贡献者版本的行为以某种方式所侵犯，的全部专利权利要求，无论是已经取得的还是即将获得的，但不包括仅因对贡献者版本的进一步修改而受到侵犯的权利要求。在本定义中，“控制（control）”包括拥有以符合本协议要求的方式对专利进行转授权的权利。
+
+Each contributor grants you a non-exclusive, worldwide, royalty-free patent license under the contributor's essential patent claims, to make, use, sell, offer for sale, import and otherwise run, modify and propagate the contents of its contributor version.
+
+每个贡献者根据贡献者的基本专利权利要求授予您一个非排他性的、全球范围内的、免专利费的专利许可，用于制作、使用、销售、许诺销售、进口和以其他方式运行、修改和传播其贡献者版本的内容。
+
+In the following three paragraphs, a “patent license” is any express agreement or commitment, however denominated, not to enforce a patent (such as an express permission to practice a patent or covenant not to sue for patent infringement). To “grant” such a patent license to a party means to make such an agreement or commitment not to enforce a patent against the party.
+
+在以下三段中，“专利许可（patent license）”是指任何表示不会执行专利的明示协议或承诺，无论其如何命名（例如实施专利的明示许可或者不得就专利侵权提起诉讼的协议）。向一方“授予（grant）”此种专利许可是指作出不会对该方执行专利的协议或承诺。
+
+If you convey a covered work, knowingly relying on a patent license, and the Corresponding Source of the work is not available for anyone to copy, free of charge and under the terms of this License, through a publicly available network server or other readily accessible means, then you must either (1) cause the Corresponding Source to be so available, or (2) arrange to deprive yourself of the benefit of the patent license for this particular work, or (3) arrange, in a manner consistent with the requirements of this License, to extend the patent license to downstream recipients. “Knowingly relying” means you have actual knowledge that, but for the patent license, your conveying the covered work in a country, or your recipient's use of the covered work in a country, would infringe one or more identifiable patents in that country that you have reason to believe are valid.
+
+如果你明知其依赖于某专利而转发受保护的作品，且未根据本协议通过公众可访问的网络服务器或者其他易于访问的方式免费为他人提供复制该作品相应的源码的途径，则你必须(1)使相应的源码可以被他人获取，或者(2) 放弃该作品的专利许可所带来的权益，或者(3)以符合本协议要求的方式，将专利许可扩展到下游接收者。“明知其依赖于”是指你实际知晓，若无专利许可，你在一个国家转发受保护的作品或者你的接收者在这个国家使用受保护的作品，将会侵犯你有理由相信有效的一项或多项可识别的该国专利。
+
+If, pursuant to or in connection with a single transaction or arrangement, you convey, or propagate by procuring conveyance of, a covered work, and grant a patent license to some of the parties receiving the covered work authorizing them to use, propagate, modify or convey a specific copy of the covered work, then the patent license you grant is automatically extended to all recipients of the covered work and works based on it.
+
+如果根据一项交易或安排，或在与之相关的情况下，你转发或通过促成转发传播受保护的作品，并向收到受保护的作品的某些当事人授予专利许可，授权他们使用、传播、修改或转发受保护作品的特定副本，则你授予的专利许可会自动拓展至受保护作品以及基于它的作品的所有接收者。
+
+A patent license is “discriminatory” if it does not include within the scope of its coverage, prohibits the exercise of, or is conditioned on the non-exercise of one or more of the rights that are specifically granted under this License. You may not convey a covered work if you are a party to an arrangement with a third party that is in the business of distributing software, under which you make payment to the third party based on the extent of your activity of conveying the work, and under which the third party grants, to any of the parties who would receive the covered work from you, a discriminatory patent license (a) in connection with copies of the covered work conveyed by you (or copies made from those copies), or (b) primarily for and in connection with specific products or compilations that contain the covered work, unless you entered into that arrangement, or that patent license was granted, prior to 28 March 2007.
+
+如果专利许可 不包含在一项专利性许可所覆盖的范围内，禁止行使本许可明确授予的一项或多项权利或以不行使这些权利为条件，则属于“歧视性（discriminatory）”专利许可。如果你与从事软件分发业务的第三方签约并依约定根据作品转发活动的范围向第三方付费，在下列情况下你不得转发受保护的作品：(a)该第三方向任何从你处收到副本的一方授予与你转发的受保护的作品副本（或这些副本的复制件）相关的歧视性专利许可，或(b)该第三方向任何从你处收到副本的一方授予主要用于包含受保护的作品的特定产品或汇编或者与之相关的歧视性专利许可，除非你加入约定的时间或专利许可的时间在2007年3月28日之前。
+
+Nothing in this License shall be construed as excluding or limiting any implied license or other defenses to infringement that may otherwise be available to you under applicable patent law.
+
+本协议中的任何内容均不应被解释为排除或限制任何默示许可或其他在所适用的专利法下可能有效的侵权抗辩。
+
+### 12. No Surrender of Others' Freedom.
+
+### 12. 不得牺牲他人自由
+
+If conditions are imposed on you (whether by court order, agreement or otherwise) that contradict the conditions of this License, they do not excuse you from the conditions of this License. If you cannot convey a covered work so as to satisfy simultaneously your obligations under this License and any other pertinent obligations, then as a consequence you may not convey it at all. For example, if you agree to terms that obligate you to collect a royalty for further conveying from those to whom you convey the Program, the only way you could satisfy both those terms and this License would be to refrain entirely from conveying the Program.
+
+如果对你施加的条件（无论是通过法院命令、协议或其他方式）与本协议规定的条件相矛盾，其并不会免除你遵守本协议所设条件的义务。如果你在转发受保护的作品时无法同时满足本协议所设义务和其他相关义务，你则不得进行转发。例如，如果你同意了你有义务就向程序的转发对象就转发收取版税的条款，唯一能同时满足该义务和本协议规定的做法即为完全避免对本程序的转发。
+
+13. Use with the GNU Affero General Public License.
+
+13. 与GNU Affero通用公共许可协议的兼容
+
+Notwithstanding any other provision of this License, you have permission to link or combine any covered work with a work licensed under version 3 of the GNU Affero General Public License into a single combined work, and to convey the resulting work. The terms of this License will continue to apply to the part which is the covered work, but the special requirements of the GNU Affero General Public License, section 13, concerning interaction through a network will apply to the combination as such.
+
+不论本协议其他条款如何规定，你可以将受保护的作品与任何根据GNU Affero通用公共许可协议进行授权的作品进行连接或结合，形成结合作品（combined work），并转发产生的作品。本协议条款将会继续适用于结合作品中属于受保护的作品的部分，但是GNU Affero通用公共许可协议第13条提出的关于通过网络交互的特殊要求将会适用于结合作品本身。
+
+### 14. Revised Versions of this License.
+
+### 14. 本许可协议的修订版
+
+The Free Software Foundation may publish revised and/or new versions of the GNU General Public License from time to time. Such new versions will be similar in spirit to the present version, but may differ in detail to address new problems or concerns.
+
+自由软件基金会可以不时地发布修改版或新版的GNU通用公共许可协议。新版本将秉持与早先版本同样的精神，但可能会为解决新的问题或担忧而在细节上有所不同。
+
+Each version is given a distinguishing version number. If the Program specifies that a certain numbered version of the GNU General Public License “or any later version” applies to it, you have the option of following the terms and conditions either of that numbered version or of any later version published by the Free Software Foundation. If the Program does not specify a version number of the GNU General Public License, you may choose any version ever published by the Free Software Foundation.
+
+每个版本都具会有不同的版本号。如果程序明确指出适用特定版本的GNU通用公共许可协议“或任何后续版本”，你可以选择采用自由软件基金会发布的该特定版本或者任何后续的版本的条款与条件。如果本程序并未明确指出其适用的GNU通用公共许可协议的版本号，你则可以选择自由软件基金会发布的任意一版。
+
+If the Program specifies that a proxy can decide which future versions of the GNU General Public License can be used, that proxy's public statement of acceptance of a version permanently authorizes you to choose that version for the Program.
+
+如果本程序指定某一代理决定适用某一将来版本的GNU通用公共许可协议，则该代理接受某一版本的公共陈述将会永久授权你为程序选择该版本的的GNU通用公共许可协议协议。
+
+Later license versions may give you additional or different permissions. However, no additional obligations are imposed on any author or copyright holder as a result of your choosing to follow a later version.
+
+新版本的许可协议可能会给予你额外的或不同的许可。但是，选择采用新版本的许可协议将不会向任何作者或者著作权人施加任何额外义务。
+
+### 15. Disclaimer of Warranty.
+
+### 15. 免责声明
+
+THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY APPLICABLE LAW. EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT HOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM “AS IS” WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM IS WITH YOU. SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
+
+在所适用的法律允许的范围内，本程序不存在任何的保证。除非另有书面声明，著作权人和/或其他当事人“现以”不做出任何种类的、明示或默示的保证的方式提供本程序，包括但不限于对可销售型和特定目的的适用性的默示保证。本程序质量与性能的一切风险均应由你自行承担。如果程序被证明有缺陷，您应承担所有必要的维护、修理或修正费用。
+
+### 16. Limitation of Liability.
+
+### 16. 责任限制
+
+IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING WILL ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MODIFIES AND/OR CONVEYS THE PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY GENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE USE OR INABILITY TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO LOSS OF DATA OR DATA BEING RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD PARTIES OR A FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS), EVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+在任何情况下，除非所适用的法律要求或经书面同意，否则任何著作权人或任何根据上述条款修改和/或转发程序的其他当事人均不对你承担损害赔偿责任，包括任何因使用或无法使用本程序而产生的一般的、特殊的、附带或间接损害赔偿（包括但不限于数据丢失、数据篡改、你或第三方遭受的损失或者程序无法与其他任何程序共同运行），即使该著作权人或其他当事人已被告知此类损害的可能性。
+
+### 17. Interpretation of Sections 15 and 16.
+
+### 17. 第15、16条的解释
+
+If the disclaimer of warranty and limitation of liability provided above cannot be given local legal effect according to their terms, reviewing courts shall apply local law that most closely approximates an absolute waiver of all civil liability in connection with the Program, unless a warranty or assumption of liability accompanies a copy of the Program in return for a fee.
+
+如果前述免责声明和责任限制的条款无法获得当地法律效力，审查的法院应当适用最接近于放弃有关本程序的民事责任的本地法律规定，除非程序副本为其附带的保证或者责任承诺收费。
+
+END OF TERMS AND CONDITIONS
+
+以下无正文
+
+
 ***
 
-> **翻译中 | TRANSLATION IN PROGRESS......**
+> **正文翻译已完成，附件将会尽快更新**
