@@ -1,8 +1,5 @@
-
--- 20200206 UPDATED --
-
 # GNU General Public License version 3
-## GNU通用公共许可协议 v3 （GPL v3）
+### GNU通用公共许可协议 v3 （GPL v3）
 ________________________________________
 GNU GENERAL PUBLIC LICENSE
 
@@ -16,9 +13,9 @@ Everyone is permitted to copy and distribute verbatim copies of this license doc
 
 This Chinese translation applies CC BY-NC-SA 4.0 (Attribution-Non Commercial-Share Alike 4.0 International). 
 
-本中文翻译文本适用CC BY-NC-SA 4.0协议。
+本中文译文适用CC BY-NC-SA 4.0协议。
 
-作者（译文） | Author(Chinese Translation): 
+译文作者 | Author(Chinese Translation): 
 
 Qin Pengfei | chinpengfei@outlook.com
 
