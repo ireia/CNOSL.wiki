@@ -470,7 +470,7 @@ Later license versions may give you additional or different permissions. However
 
 THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY APPLICABLE LAW. EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT HOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM “AS IS” WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM IS WITH YOU. SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
 
-在所适用的法律允许的范围内，本程序不存在任何的保证。除非另有书面声明，著作权人和/或其他当事人“现以”不做出任何种类的、明示或默示的保证的方式提供本程序，包括但不限于对可销售型和特定目的的适用性的默示保证。本程序质量与性能的一切风险均应由你自行承担。如果程序被证明有缺陷，您应承担所有必要的维护、修理或修正费用。
+**在所适用的法律允许的范围内，本程序不存在任何的保证。除非另有书面声明，著作权人和/或其他当事人“现以”不做出任何种类的、明示或默示的保证的方式提供本程序，包括但不限于对可销售型和特定目的的适用性的默示保证。本程序质量与性能的一切风险均应由你自行承担。如果程序被证明有缺陷，您应承担所有必要的维护、修理或修正费用。**
 
 ### 16. Limitation of Liability.
 
@@ -478,7 +478,7 @@ THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY APPLICABLE LAW.
 
 IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING WILL ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MODIFIES AND/OR CONVEYS THE PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY GENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE USE OR INABILITY TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO LOSS OF DATA OR DATA BEING RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD PARTIES OR A FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS), EVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
 
-在任何情况下，除非所适用的法律要求或经书面同意，否则任何著作权人或任何根据上述条款修改和/或转发程序的其他当事人均不对你承担损害赔偿责任，包括任何因使用或无法使用本程序而产生的一般的、特殊的、附带或间接损害赔偿（包括但不限于数据丢失、数据篡改、你或第三方遭受的损失或者程序无法与其他任何程序共同运行），即使该著作权人或其他当事人已被告知此类损害的可能性。
+**在任何情况下，除非所适用的法律要求或经书面同意，否则任何著作权人或任何根据上述条款修改和/或转发程序的其他当事人均不对你承担损害赔偿责任，包括任何因使用或无法使用本程序而产生的一般的、特殊的、附带或间接损害赔偿（包括但不限于数据丢失、数据篡改、你或第三方遭受的损失或者程序无法与其他任何程序共同运行），即使该著作权人或其他当事人已被告知此类损害的可能性。**
 
 ### 17. Interpretation of Sections 15 and 16.
 
@@ -495,4 +495,4 @@ END OF TERMS AND CONDITIONS
 
 ***
 
-> **正文翻译已完成，附件将会尽快更新**
+> **正文翻译已完成，附件的翻译将会尽快更新**
