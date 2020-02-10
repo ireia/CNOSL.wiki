@@ -12,14 +12,15 @@ Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>
 
 Everyone is permitted to copy and distribute verbatim copies of this license document (English version only), but changing it is not allowed.
 
+***
 
-GNU GENERAL PUBLIC LICENSE - CHINESE VERSION
-
-This Chinese translation applies CC BY-NC-SA 4.0 (Attribution-Non Commercial-Share Alike 4.0 International).
+This Chinese translation applies CC BY-NC-SA 4.0 (Attribution-Non Commercial-Share Alike 4.0 International). 
 
 本中文翻译文本适用CC BY-NC-SA 4.0协议。
 
-Author: Qin Pengfei | qinpengfei@debund.com
+作者（译文） | Author(Chinese Translation): 
+
+Qin Pengfei | chinpengfei@outlook.com
 
 ________________________________________
 
@@ -250,7 +251,7 @@ GNU通用公共许可协议（为方便阅读，以下简称“GPL协议”）�
 
 ### 15. 免责声明
 
-**在所适用的法律允许的范围内，本程序不存在任何的保证。除非另有书面声明，著作权人和/或其他当事人“现以”不做出任何种类的、明示或默示的保证的方式提供本程序，包括但不限于对可销售型和特定目的的适用性的默示保证。本程序质量与性能的一切风险均应由你自行承担。如果程序被证明有缺陷，您应承担所有必要的维护、修理或修正费用。**
+**在所适用的法律允许的范围内，本程序不存在任何的保证。除非另有书面声明，著作权人和/或其他当事人“现以”不做出任何种类的、明示或默示的保证的方式提供本程序，包括但不限于对可销售性和适用于特定目的的默示保证。本程序质量与性能的一切风险均应由你自行承担。如果程序被证明有缺陷，您应承担所有必要的维护、修理或修正费用。**
 
 ### 16. 责任限制
 
@@ -264,4 +265,41 @@ GNU通用公共许可协议（为方便阅读，以下简称“GPL协议”）�
 
 ***
 
-> **正文翻译已完成，附件的翻译将会尽快更新**
+### 如何将上述条款适用于你的新程序中
+
+如果你开发了一个新程序，并希望它尽最大限度为公众所使用，最好的办法就是使你的程序成为任何人可以根据本协议再分发和修改的自由软件。
+
+为此，可以在程序中附上以下声明。将声明附每个源文件的开头以有效做出免责说明是最保险的做法；并且每个文件应该有一行版权声明行，并指向可以找到完整声明的页面。
+
+>    <在本行写明程序名称及程序功能简介>
+>    Copyright (C) <年份>  <作者名称>
+>
+>    本程序为自由软件：你可以根据自由软件基金会发布的
+>    GNU通用公共许可协议第三版或者更新的版本（任选）
+>    的规定对本程序进行再分发和/或修改。 
+>
+>    我们希望分发的这款程序对你是有用的，但是我们不提
+>    供任何保证；也不提供任何对可销售性和适用于特定目
+>    的的默示保证。详情请查阅GNU通用公共许可协议。
+>
+>    你应已随同本程序收到一份GNU通用公共许可协议的副本，
+>    如未收到，请查阅<http://www.gnu.org/licenses/>
+
+你也可以将你的联系信息放在电子或纸质的邮件中。
+
+如果程序会进行终端交互，当程序在交互模式下启动时，让程序输出如下简短声明：
+
+>    <程序名称>  Copyright (C) <年份>  <作者名称 >
+>
+>    本程序绝不提供保证；更多详情请输入'show w'查看。
+>    这是一款自由软件，欢迎你在符合特定条件的情况下对
+>    本程序进行再分发；更多详情请输入'show c'查看.
+
+上面的声明假定 “ show w”和“ show c” 命令会显GPL协议的相应部分。 当然，你的程序中的命令可以是不同的；在GUI界面中，你可以使用“关于”选项。
+
+如有必要，你还应当让你的雇主（如果你是受雇的程序员）或学校，如有，签署一份“放弃版权声明”。关于这一点的更多详情，以及如何使用和遵守GNU GPL协议，请参考<http://www.gnu.org/licenses/>。
+
+本GNU通用公共许可协议不允许将你的程序并入专有程序的行为。 如果你的程序是一个子程序库，更好的考虑是允许专有应用程序与该库进行链接，如果你确实希望允许此种情况，可以使用GNU Lesser General Public License（GNU较宽松通用公共许可协议，LGPL）而非本协议。但还请事先查阅<http://www.gnu.org/philosophy/why-not-lgpl.html>。
+
+***
+COMPLETE TEXTS: 20200210  revision
