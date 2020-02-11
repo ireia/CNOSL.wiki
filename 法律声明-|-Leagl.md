@@ -1,4 +1,4 @@
-**Please read the following content carefully. Any distribution or modification shall be deemed as acceptance of the following conditions. **
+**Please read the following content carefully. Any distribution or modification shall be deemed as acceptance of the following conditions.**
 
 **请详细阅读下列内容，任何分发或修改行为均视为对下列声明的接受。**
 
