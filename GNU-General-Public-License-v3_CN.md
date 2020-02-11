@@ -11,9 +11,14 @@ Everyone is permitted to copy and distribute verbatim copies of this license doc
 
 ***
 
-This Chinese translation applies CC BY-NC-SA 4.0 (Attribution-Non Commercial-Share Alike 4.0 International). 
+This is an unofficial translation of the GNU General Public License into Chinese. It was not published by the Free Software Foundation, and does not legally state the distribution terms for software that uses the GNU GPL—only the original English text of the GNU GPL does that. However, we hope that this translation will help Chinese speakers understand the GNU GPL better.
 
-本中文译文适用CC BY-NC-SA 4.0协议。
+This Chinese translation applies CC BY-NC-SA 4.0 (Attribution-Non Commercial-Share Alike 4.0 International). You may publish this translation, modified or unmodified, only under the terms at [http://www.gnu.org/licenses/translations.html](http://www.gnu.org/licenses/translations.html).
+
+这是GNU通用公共许可协议的非官方中文翻译。它不是由自由软件基金会（Free Software Foundation）发行的，也不能在法律上说明使用GNU GPL的软件的分发条款-只有GNU GPL的原始英文文本有该等效力。 但是，我们希望此翻译能够帮助中文母语者更好地理解GNU GPL。
+
+本中文译文适用CC BY-NC-SA 4.0协议。你可以根据[http://www.gnu.org/licenses/translations.html](http://www.gnu.org/licenses/translations.html)中的条款发布该翻译，无论是否修改。
+
 
 译文作者 | Author(Chinese Translation): 
 
